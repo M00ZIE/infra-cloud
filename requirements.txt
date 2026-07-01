@@ -1,0 +1,7 @@
+azure-functions
+azure-storage-blob
+azure-cosmos
+azure-identity
+opentelemetry-api
+opentelemetry-sdk
+opentelemetry-instrumentation-azure-functions
